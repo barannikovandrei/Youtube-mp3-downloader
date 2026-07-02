@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube MP3 Downloader",
+  "version": "1.0.0",
+  "description": "Télécharge l'audio d'une vidéo YouTube au format MP3.",
+  "permissions": ["activeTab", "downloads"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://youtu.be/*",
+    "http://127.0.0.1:8765/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YouTube MP3 Downloader"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

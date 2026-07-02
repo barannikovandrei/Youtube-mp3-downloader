@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube MP3 Downloader</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="logo">MP3</div>
+        <div>
+          <h1>YouTube MP3</h1>
+          <p class="subtitle">Téléchargez l'audio d'une vidéo YouTube</p>
+        </div>
+      </header>
+
+      <label class="field-label" for="url-input">URL YouTube</label>
+      <input
+        id="url-input"
+        type="url"
+        placeholder="https://www.youtube.com/watch?v=..."
+        autocomplete="off"
+      />
+
+      <div class="actions">
+        <button id="use-tab-btn" type="button" class="btn btn-secondary">
+          Utiliser l'onglet actuel
+        </button>
+        <button id="download-btn" type="button" class="btn btn-primary">
+          Télécharger MP3
+        </button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
